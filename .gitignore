@@ -1,0 +1,9 @@
+build/
+dist/
+
+Pool-*.csv
+ex.hpp
+*.log
+*.dmp
+*.dll
+*.zip
